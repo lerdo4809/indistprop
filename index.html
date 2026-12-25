@@ -155,6 +155,8 @@
   footer{padding:38px 0 46px}
   .foot{display:flex;flex-wrap:wrap;gap:10px 32px;align-items:baseline}
   .foot .name{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:20px}
+  .foot .name-wrap{display:flex;flex-direction:column;line-height:1.15}
+  .foot .place{color:var(--muted);font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
   .foot .tag{color:var(--muted)}
   .foot .copy{margin-left:auto;color:var(--muted);font-size:14.5px}
 
@@ -397,9 +399,9 @@
 
 <footer>
   <div class="wrap foot">
-    <span class="name">IndistProp</span>
+    <span class="name-wrap"><span class="name">IndistProp</span><span class="place">Applegate, California</span></span>
     <span class="tag">35mm Film Scanning &amp; Manual Data Entry</span>
-    <span class="copy">&copy; 2026 IndistProp, Applegate, California</span>
+    <span class="copy">&copy; 2026 IndistProp</span>
   </div>
 </footer>
 
