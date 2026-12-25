@@ -51,6 +51,8 @@
     padding:5px 4px;border-radius:3px}
   .brand .holes i{width:6px;height:8px;background:var(--film-ink);border-radius:1.5px}
   .brand .holes i:nth-child(2),.brand .holes i:nth-child(3){background:#e08a3c}
+  .brand .brand-text{display:flex;flex-direction:column;line-height:1.05}
+  .brand .brand-place{font-family:"Source Sans 3",system-ui,sans-serif;font-weight:600;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
   .nav nav{display:flex;gap:6px;margin-left:auto}
   .nav nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15.5px;
     padding:10px 12px;border-radius:8px}
@@ -229,7 +231,7 @@
 <header>
   <div class="wrap nav">
     <a class="brand" href="#top" aria-label="IndistProp home">
-      <span class="holes" aria-hidden="true"><i></i><i></i><i></i><i></i></span>IndistProp
+      <span class="holes" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="brand-text">IndistProp<span class="brand-place">Applegate, California</span></span>
     </a>
     <nav aria-label="Sections">
       <a href="#services">Services</a>
